@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Plataforma de apoio a ONGs - Projeto acadêmico com foco em acessibilidade e deploy.">
+  <title>Plataforma de ONGs</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header>
+    <h1>Plataforma de ONGs</h1>
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#ongs">ONGs</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <button id="modoEscuroBtn" aria-label="Alternar modo escuro">🌙</button>
+  </header>
+
+  <main id="conteudo">
+    <section id="sobre">
+      <h2>Sobre o Projeto</h2>
+      <p>
+        Este site foi criado como parte de uma experiência prática acadêmica,
+        com o objetivo de divulgar ONGs e incentivar o voluntariado. O projeto aplica
+        princípios de acessibilidade (WCAG 2.1) e boas práticas de versionamento e deploy.
+      </p>
+    </section>
+
+    <section id="ongs" aria-label="Lista de ONGs">
+      <h2>ONGs em Destaque</h2>
+      <div class="card-container">
+        <article class="card">
+          <img src="images/ong1.jpg" alt="Logo da ONG Esperança Viva">
+          <h3>ONG Esperança Viva</h3>
+          <p>Atua com apoio a famílias em situação de vulnerabilidade social.</p>
+          <a href="#" class="botao" aria-label="Saiba mais sobre ONG Esperança Viva">Saiba mais</a>
+        </article>
+
+        <article class="card">
+          <img src="images/ong2.jpg" alt="Logo da ONG Cuidar do Amanhã">
+          <h3>ONG Cuidar do Amanhã</h3>
+          <p>Promove a educação e o bem-estar de crianças e adolescentes.</p>
+          <a href="#" class="botao" aria-label="Saiba mais sobre ONG Cuidar do Amanhã">Saiba mais</a>
+        </article>
+
+        <article class="card">
+          <img src="images/ong3.jpg" alt="Logo da ONG Natureza Viva">
+          <h3>ONG Natureza Viva</h3>
+          <p>Desenvolve projetos ambientais e campanhas de reflorestamento.</p>
+          <a href="#" class="botao" aria-label="Saiba mais sobre ONG Natureza Viva">Saiba mais</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <form aria-label="Formulário de contato">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+        <button type="submit" class="botao">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Plataforma de ONGs — Desenvolvido por Fernando Ferreira da Costa</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
